@@ -1,0 +1,9 @@
+:root{--navy:#1b365d;--saffron:#f59a23}
+body{background:#f2f4f8}
+.gov-bar{background:var(--navy);border-bottom:4px solid var(--saffron)}
+.gov-bar .nav-link{color:#dbe4f3;border-radius:6px}.gov-bar .nav-link.active,.gov-bar .nav-link:hover{background:rgba(255,255,255,.15);color:#fff}
+.stat{border:0;border-left:5px solid var(--navy);box-shadow:0 1px 3px rgba(0,0,0,.08)}.stat h2{font-weight:700}
+img.thumb{height:38px;border-radius:4px;border:1px solid #ccd}
+.preview{max-height:260px;max-width:100%;border-radius:8px;border:1px solid #ccd}
+.btn-saffron{background:var(--saffron);border-color:var(--saffron);color:#1b1b1b;font-weight:600}
+.login-wrap{min-height:100vh;display:grid;place-items:center}
